@@ -1,0 +1,38 @@
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# PyTorch / ML
+*.pt
+*.pth
+*.ckpt
+runs/
+logs/
+outputs/
+
+# Data (large files)
+data/raw/
+data/processed/
+*.csv
+*.tsv
+*.h5
+*.hdf5
+
+# OS
+.DS_Store
+Thumbs.db
